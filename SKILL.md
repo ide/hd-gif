@@ -1,6 +1,6 @@
 ---
 name: hd-gif
-description: Make a high-quality GIF from a video with gifski, sized for posting on X (Twitter): up to 1920×1080 at 30 fps, with the best settings that fit X's 15 MB limit chosen automatically. Use whenever someone asks to make, convert or export a GIF or animated GIF from a video, screen recording, simulator recording or clip, to turn a demo into a GIF for X or Twitter, or to get a GIF under an upload size limit, even when they do not mention gifski.
+description: "Make a high-quality GIF from a video with gifski, sized for posting on X (Twitter): up to 1920×1080 at 30 fps, with the best settings that fit X's 15 MB limit chosen automatically. Use whenever someone asks to make, convert or export a GIF or animated GIF from a video, screen recording, simulator recording or clip, to turn a demo into a GIF for X or Twitter, or to get a GIF under an upload size limit, even when they do not mention gifski."
 license: MIT
 ---
 
