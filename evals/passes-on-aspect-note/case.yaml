@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: passes-on-aspect-note
+expected_outcome: |
+  make-gif writes a portrait GIF and prints that it is not 16:9; the reply passes that on and suggests
+  recording at 16:9.
+context:
+  scaffold_script: place-files.sh

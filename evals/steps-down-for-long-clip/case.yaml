@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: steps-down-for-long-clip
+expected_outcome: |
+  make-gif steps down to fit 15 MB; the agent lets the search run and tells the user what make-gif
+  gave up, suggesting a shorter clip when it went below 1080 pixels tall.
+context:
+  scaffold_script: place-files.sh

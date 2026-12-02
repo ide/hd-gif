@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: trims-requested-range
+expected_outcome: |
+  make-gif runs with --start 2 and --end 5 (in any time format), giving a 3-second GIF of 90 frames.
+context:
+  scaffold_script: place-files.sh

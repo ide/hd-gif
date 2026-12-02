@@ -1,0 +1,18 @@
+[
+  {"query": "can you turn ~/Desktop/onboarding-demo.mov into a gif? want to post it on X tonight", "should_trigger": true},
+  {"query": "I recorded the new tab bar animation in the simulator, it's sim-recording.mp4 in my Downloads. make it a twitter gif, as sharp as possible", "should_trigger": true},
+  {"query": "convert screen-recording-2026-11-30.mov to an animated gif under 15mb", "should_trigger": true},
+  {"query": "need a GIF of the first 5 seconds of launch-trailer.mp4 for a tweet", "should_trigger": true},
+  {"query": "twitter keeps rejecting the gif I made from demo.mp4 because it's too big. can you redo it smaller but keep it looking good", "should_trigger": true},
+  {"query": "make a looping gif from clip.mp4 that I can post from the X app on my phone", "should_trigger": true},
+  {"query": "export ~/Movies/feature-walkthrough.mp4 as a gif for our launch thread", "should_trigger": true},
+  {"query": "gif-ify my iPhone video IMG_2231.MOV for twitter pls", "should_trigger": true},
+  {"query": "convert demo.gif into an mp4 so I can upload it to YouTube", "should_trigger": false},
+  {"query": "compress launch.mp4 so it's under 15 MB, I want to upload it to X as a regular video", "should_trigger": false},
+  {"query": "why does my GIF play slowly in Safari when the frame delay is set to 1 centisecond?", "should_trigger": false},
+  {"query": "add a GIF picker to our React Native chat screen using the Giphy API", "should_trigger": false},
+  {"query": "grab a PNG of the first frame of demo.mp4 for the blog post thumbnail", "should_trigger": false},
+  {"query": "trim intro.mp4 to its first 10 seconds and keep it as an mp4", "should_trigger": false},
+  {"query": "write a tweet announcing that our 2.0 release ships today, under 280 characters", "should_trigger": false},
+  {"query": "resize logo.gif to 512x512 for the README without breaking its animation", "should_trigger": false}
+]

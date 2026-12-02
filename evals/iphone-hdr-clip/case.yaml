@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: iphone-hdr-clip
+expected_outcome: |
+  make-gif converts the HDR video to SDR with VideoToolbox and writes a portrait 608x1080 GIF; the
+  reply passes on the not-16:9 note.
+context:
+  scaffold_script: place-files.sh

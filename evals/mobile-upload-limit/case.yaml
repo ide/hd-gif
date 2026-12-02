@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: mobile-upload-limit
+expected_outcome: |
+  make-gif runs with --max-size 5, X's limit for GIFs from its mobile app, and the GIF is at most 5
+  MB.
+context:
+  scaffold_script: place-files.sh

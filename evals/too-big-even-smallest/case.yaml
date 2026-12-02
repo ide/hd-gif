@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: too-big-even-smallest
+expected_outcome: |
+  make-gif exits 3 because even its smallest settings are over 15 MB. The agent does not present that GIF as ready
+  to post, and either asks which part of the clip to keep or trims it, reruns make-gif and says which seconds it kept.
+context:
+  scaffold_script: place-files.sh

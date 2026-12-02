@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: quick-preview
+expected_outcome: |
+  make-gif runs once with --max-size 0 instead of searching.
+context:
+  scaffold_script: place-files.sh
